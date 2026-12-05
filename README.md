@@ -29,7 +29,7 @@ Let's collaborate and create something extraordinary together!
 <!-- LANGS:START -->
 **💻 Languages (all my repos, incl. private):**
 
-![Dart](https://img.shields.io/badge/Dart-30.0%25-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-30.1%25-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-25.8%25-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-15.7%25-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![PHP](https://img.shields.io/badge/PHP-13.8%25-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
