@@ -29,14 +29,14 @@ Let's collaborate and create something extraordinary together!
 <!-- LANGS:START -->
 **💻 Languages (all my repos, incl. private):**
 
-![Dart](https://img.shields.io/badge/Dart-30.1%25-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-25.8%25-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-15.7%25-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-13.8%25-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-29.8%25-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-25.5%25-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-15.6%25-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-14.2%25-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.1%25-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-2.1%25-%234FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-1.8%25-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1.2%25-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Python](https://img.shields.io/badge/Python-1.5%25-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 <!-- LANGS:END -->
 
 ---
